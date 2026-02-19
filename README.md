@@ -1,4 +1,4 @@
-# 🎵 YouTube Audio Downloader (MP3)
+# 🎵 YT MUSICA SIN COPY (MP3)
 
 Un descargador masivo y portable de listas de reproducción de YouTube, desarrollado en Python y optimizado para la automatización de bibliotecas musicales personales.
 
